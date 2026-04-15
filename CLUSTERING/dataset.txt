@@ -1,0 +1,21 @@
+id,text,cluster_label
+0,"I can't sleep because my mind is racing and I feel like something bad is going to happen. I'm so anxious all the time.",Anxiety
+1,"Why am I even here? Nothing feels worth it anymore. I just stay in bed all day and cry for no reason.",Depression
+2,"You've got this! Keep going step by step. Every small win counts. Believe in yourself and stay strong.",Motivation
+3,"Got up, had coffee, went to work, and everything felt normal. No strong emotions today.",Neutral
+4,"My heart is pounding and I feel like I'm going to pass out. I don't know why I feel so tense all the time.",Anxiety
+5,"I lost interest in everything I used to love. Music, games, even hanging out with friends feels empty.",Depression
+6,"Wake up early, drink water, exercise, and start your day with a positive mindset. You can do it!",Motivation
+7,"The weather is okay, traffic was normal, and nothing out of the ordinary happened today.",Neutral
+8,"Constantly checking my phone and comparing myself to others is making me feel anxious and insecure.",Anxiety
+9,"Some days it's hard to get out of bed, but I remind myself that things can get better with time and support.",Depression
+10,"Every challenge is a chance to grow. Focus on progress, not perfection. You're stronger than you think.",Motivation
+11,"Just followed the news, checked email, and everything was regular. No excitement or stress.",Neutral
+12,"My palms are sweaty and I feel like I'm going to have a panic attack every time I step outside.",Anxiety
+13,"I eat because I'm supposed to, not because I'm hungry. Food doesn't taste the same anymore.",Depression
+14,"Start small, stay consistent, and celebrate every little achievement. You are on the right path.",Motivation
+15,"Nothing major happened today. Just a normal day at home doing chores and watching TV.",Neutral
+16,"I feel anxious about my exams even though I've studied a lot. I keep thinking I'm going to fail.",Anxiety
+17,"I haven't smiled in weeks. Everything feels heavy and I don't know how to ask for help.",Depression
+18,"You don't have to be perfect to be great. Keep learning and growing every day.",Motivation
+19,"Checked the weather app, bought groceries, and came back. Nothing remarkable.",Neutral
